@@ -37,9 +37,9 @@
   },
   {
     "full_name": "Canop/broot",
-    "stargazers_count": 13276,
+    "stargazers_count": 13287,
     "open_issues_count": 98,
-    "forks_count": 338
+    "forks_count": 340
   },
   {
     "full_name": "smoka7/multicursors.nvim",
@@ -49,9 +49,9 @@
   },
   {
     "full_name": "stevearc/oil.nvim",
-    "stargazers_count": 7095,
-    "open_issues_count": 171,
-    "forks_count": 278
+    "stargazers_count": 7098,
+    "open_issues_count": 170,
+    "forks_count": 279
   },
   {
     "full_name": "sts10/rust-command-line-utilities",
@@ -67,9 +67,9 @@
   },
   {
     "full_name": "made-in-common/ni",
-    "stargazers_count": 8321,
-    "open_issues_count": 28,
-    "forks_count": 281
+    "stargazers_count": 8318,
+    "open_issues_count": 31,
+    "forks_count": 282
   },
   {
     "full_name": "iway1/react-ts-form",
@@ -79,7 +79,7 @@
   },
   {
     "full_name": "epwalsh/obsidian.nvim",
-    "stargazers_count": 6218,
+    "stargazers_count": 6219,
     "open_issues_count": 195,
     "forks_count": 248
   },
@@ -91,50 +91,50 @@
   },
   {
     "full_name": "google/react-schemaorg",
-    "stargazers_count": 526,
+    "stargazers_count": 527,
     "open_issues_count": 11,
     "forks_count": 22
   },
   {
     "full_name": "AstroNvim/AstroNvim",
-    "stargazers_count": 14494,
+    "stargazers_count": 14498,
     "open_issues_count": 0,
     "forks_count": 947
   },
   {
     "full_name": "type-challenges/type-challenges",
-    "stargazers_count": 48576,
-    "open_issues_count": 33347,
-    "forks_count": 5234
+    "stargazers_count": 48579,
+    "open_issues_count": 33349,
+    "forks_count": 5235
   },
   {
     "full_name": "pmndrs/react-three-fiber",
-    "stargazers_count": 34415,
-    "open_issues_count": 22,
-    "forks_count": 2198
+    "stargazers_count": 34482,
+    "open_issues_count": 26,
+    "forks_count": 2204
   },
   {
     "full_name": "bradtraversy/design-resources-for-developers",
-    "stargazers_count": 67592,
+    "stargazers_count": 67607,
     "open_issues_count": 5,
-    "forks_count": 12298
+    "forks_count": 12296
   },
   {
     "full_name": "coding-horror/basic-computer-games",
-    "stargazers_count": 11089,
+    "stargazers_count": 11090,
     "open_issues_count": 10,
-    "forks_count": 1341
+    "forks_count": 1340
   },
   {
     "full_name": "public-apis/public-apis",
-    "stargazers_count": 505004,
-    "open_issues_count": 3636,
-    "forks_count": 57362
+    "stargazers_count": 505342,
+    "open_issues_count": 3695,
+    "forks_count": 57442
   },
   {
     "full_name": "motiondivision/motion",
-    "stargazers_count": 36663,
-    "open_issues_count": 12,
-    "forks_count": 1741
+    "stargazers_count": 36877,
+    "open_issues_count": 13,
+    "forks_count": 1764
   }
 ]
